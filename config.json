@@ -1,0 +1,45 @@
+{
+  "notifications": {
+    "telegram": {
+      "enabled": false,
+      "bot_token": "",
+      "chat_id": "",
+      "events": [
+        "run_completed",
+        "run_failed",
+        "run_skipped",
+        "alert_created",
+        "alert_escalated",
+        "alert_resolved",
+        "pipeline_started",
+        "pipeline_step_completed",
+        "pipeline_completed",
+        "pipeline_failed",
+        "pipeline_stuck",
+        "kpi_target_hit",
+        "kpi_decline",
+        "weekly_summary",
+        "agent_first_run",
+        "agent_overdue",
+        "agent_streak",
+        "system_error"
+      ],
+      "quiet_hours": {
+        "enabled": false,
+        "start": "22:00",
+        "end": "08:00",
+        "timezone": "UTC",
+        "except": ["alert_escalated", "system_error"]
+      }
+    }
+  },
+  "system": {
+    "timezone": "UTC",
+    "max_parallel_agents": 1,
+    "agent_timeout_seconds": 300,
+    "pipeline_stuck_threshold_hours": 48,
+    "alert_escalation_days": 7,
+    "kpi_decline_threshold": 2,
+    "run_log_max_entries": 1000
+  }
+}

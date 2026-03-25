@@ -148,6 +148,7 @@ Example implementations: `examples/runners/runner-bash.sh`, `examples/runners/ru
 
 ## Key Rules
 
+- **Agent folders must be self-contained and portable** — all agent-specific data, config, and outputs live inside the agent's folder, never at project root. You should be able to copy an agent folder to another workspace.
 - Agents read from `knowledge/` and `journal/`, write to `journal/` only
 - Knowledge files are static — agents propose changes but never edit directly
 - MEMORY.md starts empty; pre-filling with assumptions is an anti-pattern

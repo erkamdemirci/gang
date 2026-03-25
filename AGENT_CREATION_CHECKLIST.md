@@ -46,6 +46,8 @@ Use this after creating a new agent to verify it's complete and ready.
 - [ ] data/imports/ folder exists with instructions for human data drops
 - [ ] outputs/ folder exists
 - [ ] Any required scripts are in scripts/ and are executable
+- [ ] All agent-specific data directories live inside the agent folder (not at project root)
+- [ ] Agent folder is self-contained — could be copied to another workspace and still make sense
 
 ### Registration
 - [ ] Agent is registered in AGENT_REGISTRY.md

@@ -53,9 +53,12 @@ Keep it simple. Start with one skill per cycle. Don't over-engineer.
 
 ## Step 5: Set Up Data Flow
 
+**Everything lives inside the agent folder.** Agent folders must be self-contained and portable — you should be able to copy an agent to another workspace and have everything it needs.
+
 1. **data/imports/** — what data does the human need to provide? Create a HOW_TO_EXPORT.md.
 2. **outputs/** — where does the agent write? Create subfolders if needed.
 3. **scripts/** — any automation scripts? Make them executable (`chmod +x`).
+4. **Agent-specific data directories** — if the agent manages structured data (JSON, configs, caches), create a dedicated directory inside the agent folder (e.g., `aso-data/`, `analytics/`). Never place agent-specific data at the project root.
 
 ## Step 6: Define Rules (RULES.md)
 

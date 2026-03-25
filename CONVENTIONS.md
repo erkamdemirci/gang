@@ -12,6 +12,8 @@
 
 ## Agent Structure
 
+Every agent folder must be **self-contained and portable**. All agent-specific data, config, and outputs live inside the agent's own folder. You should be able to copy an agent folder to another workspace and have everything it needs.
+
 Every agent folder must contain:
 
 | File | Purpose |
@@ -21,6 +23,15 @@ Every agent folder must contain:
 | `HEARTBEAT.md` | Cron schedule, what happens each cycle, decision tree |
 | `MEMORY.md` | Agent-local learnings (not shared — journal is shared memory) |
 | `RULES.md` | CAN/CANNOT do lists, handoff rules, triggers (on completion/failure/KPI decline) |
+
+Optional agent-specific directories (keep inside the agent folder, not at root):
+
+| Directory | Purpose |
+|-----------|---------|
+| `data/imports/` | Human-provided data drops (CSV, URLs, etc.) |
+| `outputs/` | Dated agent outputs |
+| `scripts/` | Agent-specific automation scripts |
+| Agent-specific data dirs | Any structured data the agent manages (e.g., `aso-data/`, `analytics/`). **Must live inside the agent folder, not at project root.** |
 
 ## Four Pillar Checklist
 
